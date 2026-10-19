@@ -8,6 +8,8 @@ import Search from '../pages/search/Search'
 import MovieDetails from '../pages/movie-details/MovieDetails'
 import TvDetails from '../pages/tv-details/TvDetails'
 import Error from '../pages/error/Error'
+import WatchPage from "../pages/watchpage/WatchPage.tsx"
+
 
 const router = createBrowserRouter([
   {
@@ -21,6 +23,7 @@ const router = createBrowserRouter([
       { path: 'search', element: <Search /> },
       { path: 'movie/:id', element: <MovieDetails /> },
       { path: 'tv/:id', element: <TvDetails /> },
+      { path: 'watch/:movieId', element: <WatchPage />},
       { path: '*', element: <Error /> },
     ],
   },

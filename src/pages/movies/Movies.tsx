@@ -1,10 +1,11 @@
 import { useState, useEffect } from 'react'
-import { Typography, Box } from '@mui/material'
+import { Typography, Box , Button } from '@mui/material'
 import { getPopularMovies } from '../../services/tmdb'
 import type { MediaItem } from '../../types/movie'
 import MovieGrid from '../../components/movie-grid/MovieGrid'
 import EmptyState from '../../components/empty-state/EmptyState'
 import { useBookmarks } from '../../context/BookmarkContext'
+import { Link } from 'react-router-dom'
 
 export default function Movies() {
   const [movies, setMovies] = useState<MediaItem[]>([])
@@ -37,6 +38,15 @@ export default function Movies() {
 
   return (
     <Box>
+      
+      <Button
+        component={Link}
+        to="/watch/demo"
+        variant="contained"
+      >
+        Watch Demo Movie
+      </Button>
+
       <Typography variant="h5" color="text.primary" sx={{ mb: 3, fontWeight: 600 }}>
         Movies
       </Typography>
