@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # MovieApp
 
 A modern movie discovery web application built with React, TypeScript, and Material UI. Search for movies and TV series, browse trending content, and save your favorites.
@@ -99,4 +99,3 @@ MIT
 
 # Flexnet
 Flexnet is a movie web app that allows users to be able to see popular movies and trending movie recommendations.
->>>>>>> 
