@@ -99,4 +99,4 @@ MIT
 
 # Flexnet
 Flexnet is a movie web app that allows users to be able to see popular movies and trending movie recommendations.
->>>>>>> 3f10cf17b0c902f0e4a22996162d7262acf10111
+>>>>>>> 
